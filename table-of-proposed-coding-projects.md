@@ -16,9 +16,9 @@ Contributors, please look for a project that interests you in the table below. B
 
  Proposal                        | Type                  | Languages | Hours |
 ---------------------------------|--------------------------|-----------|------|
-[Randomized SDP solver](https://github.com/GeomScale/gsoc23/wiki/Randomized-solver-for-Semidefinite-Programs) | R&D  | C++/R | 350 |  
-[More efficient volume computation](https://github.com/GeomScale/gsoc23/wiki/Volume-computation) | R&D | C++ | 350 |    
-[Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc23/wiki/Exclude-Lpsolve) | Dev |  C++/R | 175 |  
+[Randomized SDP solver](https://github.com/GeomScale/gsoc24/wiki/Randomized-solver-for-Semidefinite-Programs) | R&D  | C++/R | 350 |  
+[More efficient volume computation](https://github.com/GeomScale/gsoc24/wiki/Volume-computation) | R&D | C++ | 350 |    
+[Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc24/wiki/Exclude-Lpsolve) | Dev |  C++/R | 175 |  
 [Randomized geometric tools for anomaly detection in stock markets](https://github.com/GeomScale/gsoc24/wiki/Randomized-geometric-tools-for-anomaly-detection-in-stock-markets) | Dev | C++/R | 175 | 
 
 
