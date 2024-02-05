@@ -11,7 +11,7 @@ The volesti C++ library computes the John ellipsoid by implementing in C++ (usin
 
 The contributor will have to discuss with the mentors and find together the parts of the code that can be improved and/or optimized. Then, she/he will develop a new C++ implementation of [1]. The contributor will also compare her/his implementation against PolyRound and will write an experimental report with her/his findings.  
 
-This project is marked as small (175 hours). However, the mentors are open to discuss with the contributors how it can be extended to a large project (350 hours). 
+This project is marked as medium (175 hours). However, the mentors are open to discuss with the contributors how it can be extended to a large project (350 hours). 
 
 **Difficulty**: Medium  
 
