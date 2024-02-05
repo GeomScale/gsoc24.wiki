@@ -1,15 +1,18 @@
 ## Overview 
 
 Rounding a convex polytope is crucial to improve the mixing rate of several MCMC methods that sample uniformly from the polytope. 
-A standard method to round a convex polytope is to bring it to John position. This can be achieved by computing the largest inscribed ellipsoid of the polytope (or the John ellipsoid) and apply to it the transformation that maps the ellipsoid to the unit ball. The final polytope would be in John position. There are several software packages that round polytopes by computing the John ellipsoid. The best implementations lie in PolyRound and in Cobra Matlab library. The first is a pure Python implementation of [1] and the second a pure Matlab implementation of [1]. This project will improve the C++ implementation of [1] in volesti library; the goal is to develop a C++ implementation as fast as PolyRound's implementation.
+A standard method to round a convex polytope is to bring it to John position. This can be achieved by computing the maximum volume ellipsoid (MVE) of the polytope (or the John ellipsoid) and apply to it the transformation that maps the ellipsoid to the unit ball. The final polytope would be in John position. 
+
+An alternative method is to apply the fast transformation of the MVE problem in [2] to compute the minimum volume enclosing ellipsoid
+(MVEE) of a set of points.
 
 ## Related work
 
-The volesti C++ library computes the John ellipsoid by implementing in C++ (using Eigen library) the optimization method in [1]. However, this implementation is orders of magnitude slower than PolyRound or Cobra as it lacks vectorized and optimized computations.
+There are several software packages that round polytopes by computing the John ellipsoid. The best implementations lie in PolyRound and in Cobra Matlab library. The first is a pure Python implementation of [1] and the second a pure Matlab implementation of [1]. volesti includes an [open-source implementation](https://bnikolic.co.uk/blog/cpp-khachiyan-min-cov-ellipsoid) of Khachiyan algorithm for solving the MVEE problem. 
 
 ## Details of your coding project
 
-The contributor will have to discuss with the mentors and find together the parts of the code that can be improved and/or optimized. Then, she/he will develop a new C++ implementation of [1]. The contributor will also compare her/his implementation against PolyRound and will write an experimental report with her/his findings.
+This project will develop a C++ implementation of the transformation, it will use the C++ code in volesti to solve MVEE and apply the inverse transformation to obtain the MVE and finally round the polytope. The contributor will also has to compare the new implementation with PolyRound and write an experimental report based on her/his findings.
 
 **Difficulty**: Medium  
 
@@ -39,14 +42,16 @@ Students, please contact the first and the third mentor after completing at leas
 Students, please do one or more of the following tests before contacting the mentors above.
 
 - Easy: Compile and run volesti library. Run the rounding routines.  
-- Medium: Compare the C++ implementation of [1] in volesti with PolyRound. The contribute could use the Python interface in dingo to access the volesti's implementation.
-- Hard: Find at least two parts in the C++ implementation in volesti that can be improved/optimized and write in your report how are you going to do it.  
+- Medium: Compare the existing roudning C++ implementation in volesti that solves the MVEE problem of a uniformly distributed sample inside the polytope with PolyRound. The contribute could use the Python interface in dingo to access the volesti's implementation.
+- Hard: Write in your proposal a pseudocode of the transformation between MVE and MVEE problem.
 
 **For tips and references contact the Mentors!**
 
 ## References
 
-[1] Yin Zhang, Liyan Gao, On Numerical Solution of the Maximum Volume Ellipsoid Problem, 2003.  
+[1] Y. Zhang, L. Gao, On Numerical Solution of the Maximum Volume Ellipsoid Problem, 2003.  
+[2] L. G. Khachiyan and M. J. Todd. On the complexity of approximating the maximal
+inscribed ellipsoid for a polytope, 1993.
 
 ## Solutions of tests
 
