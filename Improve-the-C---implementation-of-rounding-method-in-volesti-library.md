@@ -44,6 +44,10 @@ Students, please do one or more of the following tests before contacting the men
 
 **For tips and references contact the Mentors!**
 
+## References
+
+[1] Yin Zhang, Liyan Gao, On Numerical Solution of the Maximum Volume Ellipsoid Problem, 2003.  
+
 ## Solutions of tests
 
 Students, please post a link to your test results here.
