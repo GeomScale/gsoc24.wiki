@@ -23,7 +23,7 @@ Contributors, please look for a project that interests you in the table below. B
 [Leveraging the increased statistical value of flux sampling](https://github.com/GeomScale/gsoc24/wiki/Leveraging-the-increased-statistical-value-of-flux-sampling) | Dev | Python | 350 |
 [Metabolic interactions inference using community flux sampling](https://github.com/GeomScale/gsoc24/wiki/Metabolic-interactions-inference-using-community-flux-sampling) |  R&D | Python | 350 |  
 [Index Replication using Portfolio Optimization Methods](https://github.com/GeomScale/gsoc24/wiki/Index-Replication-using-Portfolio-Optimization-Methods) |  Dev | R/C++ | 350 |  
-[Modernize Linear Program solver interface in dingo](https://github.com/GeomScale/gsoc24/wiki/Modernize-Linear-Program-solver-interface-in-dingo) |  Dev | Python | 350 |  
+[Modernize Linear Program solver interface in dingo](https://github.com/GeomScale/gsoc24/wiki/Modernize-Linear-Program-solver-interface-in-dingo) |  Dev | Python | 175 |  
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
