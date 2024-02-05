@@ -5,7 +5,7 @@ The project is expected to highly improve the accessibility of the preprocessing
 
 ## Related work
 
-dingo needs to solve LPs to simplify the convex polytope that corresponds to a metabolic network and to run necessary subroutines needed in by the MCMC sampling methods. In particular, it solves LPs to find the redundant facets and to compute the largest inscribed ball of a polytope. Right now dingo uses the Python interface of gurobi to solve linear programs which requires a license at hand by the user. 
+dingo needs to solve LPs to simplify the convex polytope that corresponds to a metabolic network and to run necessary subroutines needed in by the MCMC sampling methods. In particular, it solves LPs to find the redundant facets of a polytope, to compute the largest inscribed ball of a polytope and to implement FBA and FVA methods to analyze a metabolic network. Right now dingo uses the Python interface of gurobi to solve linear programs which requires a license at hand by the user. 
 
 
 ## Details of your coding project
