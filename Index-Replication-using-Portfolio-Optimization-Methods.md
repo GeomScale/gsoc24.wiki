@@ -27,7 +27,7 @@ The following links provide an overview of some potential approaches:
 
 ## Mentors
 
-- [Bachelard Cyril](https://olz.ch/en/about-us/team/cyril-bachelard) <Cyril.Bachelard at olz.ch> He is a Senior Quantitative Research Analyst in OLZ AG since 2011. He is an expert on Quantitative Research, risk forecasting, and optimization models. He is also a Ph.D. student in Algorithmic Sampling and Portfolio Optimization at the University of Lausanne. He holds a master's degree in economics and has further completed studies in mathematics, statistics, and computer science. 
+- [Bachelard Cyril](https://www.linkedin.com/in/cyril-bachelard/) <cyril.bachelard@quantarea.ch> He is a Senior Quantitative Research Analyst in OLZ AG since 2011. He is an expert on Quantitative Research, risk forecasting, and optimization models. He is also a Ph.D. student in Algorithmic Sampling and Portfolio Optimization at the University of Lausanne. He holds a master's degree in economics and has further completed studies in mathematics, statistics, and computer science. 
 
 - [Apostolos Chalkis](https://tolischal.github.io/) <tolis.chal at gmail.com> is an expert in statistical software, computational geometry, and optimization, and has previous GSoC student experience (2018 & 2019) and mentoring experience with GeomScale (2020 & 2021).
 
