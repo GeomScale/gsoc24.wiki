@@ -8,7 +8,7 @@ Apothesis is a generalized for simulating heterogeneous catalysis and deposition
 By default, kMC method is serial. Thus, Apothesis is serial. However, certain processes such us writing the output information or the output lattices can be performed in parallel without interfering with the main process of Apothesis. 
 This project is focused on distributing the computational load of Apothesis to threads i.e. a main thread will run Apothesis while other thread will be responsible for running secondary operations such as the output information which in certain cases can be very time consuming. 
 
-## Difficulty: Medium
+**Difficulty**: Medium
 
 # Skills
 Required: C++, Threads
@@ -19,6 +19,7 @@ The project will accelerate Apothesis allowing higher computational times and mo
 
 # Mentors
 •	[Nikolaos (Nikos) Cheimarios](http://users.ntua.gr/nixeimar/) <n.cheimarios at gmail.com> is a researcher with contributions in scientific software development. He has previous experience as mentor in GSoC 2020, 2022 and 2023. He is one of the authors of Apothesis, Chameleon software and several web-based scientific numerical applications.
+
 •	[Vissarion Fisikopoulos](https://vissarion.github.io/) <vissarion.fisikopoulos at gmail.com> is an international expert in mathematical software, computational geometry, and optimization, and has previous GSoC mentoring experience with Boost C++ libraries (2016-2017) and the R-project (2017).
 Students, please contact the first and the third mentor after completing at least one of the tests below.
 
