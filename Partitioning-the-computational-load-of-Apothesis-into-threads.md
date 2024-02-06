@@ -8,7 +8,8 @@ Apothesis is a generalized open-source software for simulating heterogeneous cat
 By default, kMC method is serial. Thus, Apothesis is serial. However, certain processes such us writing the output information or the output lattices can be performed in parallel without interfering with the main process of Apothesis. 
 This project is focused on distributing the computational load of Apothesis to threads i.e. a main thread will run Apothesis while other thread will be responsible for running secondary operations such as the output information which in certain cases can be very time consuming. 
 
-### Size: Medium
+## Size
+Medium
 
 ## Skills
 Required: C++, Threads
