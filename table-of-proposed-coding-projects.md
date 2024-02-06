@@ -27,6 +27,7 @@ Contributors, please look for a project that interests you in the table below. B
 [Improve the Cpp implementation of rounding method in volesti library](https://github.com/GeomScale/gsoc24/wiki/Improve-the-Cpp---implementation-of-rounding-method-in-volesti-library) |  Dev | C++ | 175 |  
 [Develop a new rounding method for convex polytopes](https://github.com/GeomScale/gsoc24/wiki/Develop-a-new-rounding-method-for-convex-polytopes) | Dev | C++ | 175 |
 [Partitioning the computational load of Apothesis into threads](https://github.com/GeomScale/gsoc24/wiki/Partitioning-the-computational-load-of-Apothesis-into-threads) | Dev | C++ | 175 |
+[Counting linear extensions with volume computation](https://github.com/GeomScale/gsoc24/wiki/Counting-linear-extensions-with-volume-computation) | R&D | C++ | 350 |
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
