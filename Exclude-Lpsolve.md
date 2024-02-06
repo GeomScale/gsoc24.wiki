@@ -4,14 +4,14 @@ Lpsolve is a C package (with R interface) to solve Linear Programs (LPs). GeomaS
 uses the C code of Lpsolve to solve LPs. These computations are useful to compute the maximum interior ball
 of a convex polytope. However, for several high-dimensional polytopes, Lpsolve fails to compute the inner
 ball correctly. This leads to an unexpected halt of `volesti`.
-The project will exclude from the R, C++ and python interfaces of `volesti` the Lpsolve solver and replace it 
+The project will exclude from the R, C++ interfaces of `volesti` the Lpsolve solver and replace it 
 with other R and C++ software that can solve LPs.
 
 
 ## Related work
 
 A few CRAN R packages that can solve LPs are: (i) [nloptr](https://CRAN.R-project.org/package=nloptr), (ii) [quadprog](https://CRAN.R-project.org/package=quadprog), (iii) [qpmadr](https://CRAN.R-project.org/package=qpmadr), (iv) [ipop](https://cran.r-project.org/web/packages/ROI.plugin.ipop/index.html).
-However, the student will have to take into account other open-source R and C++ and python packages.  
+However, the student will have to take into account other open-source R and C++ packages.  
 See also https://github.com/GeomScale/dingo/issues/84
 
 
