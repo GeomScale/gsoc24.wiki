@@ -34,7 +34,7 @@ of efficient Rounding of convex polytopes.
 - [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an international expert in mathematical software, computational geometry, and optimization, and has previous GSoC mentoring experience with Boost C++ libraries (2016-2017) and the R-project (2017).
 
 
-Students, please contact the first and the third mentor after completing at least one of the tests below.
+Students, please contact the mentors after completing at least one of the tests below.
 
 ## Tests
 
