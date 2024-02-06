@@ -20,8 +20,8 @@ The project will accelerate Apothesis allowing higher computational times and mo
 ## Mentors
 •	[Nikolaos (Nikos) Cheimarios](http://users.ntua.gr/nixeimar/) <n.cheimarios at gmail.com> is a researcher with contributions in scientific software development. He has previous experience as mentor in GSoC 2020, 2022 and 2023. He is one of the authors of Apothesis, Chameleon software and several web-based scientific numerical applications.
 
-•	[Vissarion Fisikopoulos](https://vissarion.github.io/) <vissarion.fisikopoulos at gmail.com> is an international expert in mathematical software, computational geometry, and optimization, and has previous GSoC mentoring experience with Boost C++ libraries (2016-2017) and the R-project (2017).
-Students, please contact the first and the third mentor after completing at least one of the tests below.
+•	[Vissarion Fisikopoulos](https://vissarion.github.io/) <vissarion.fisikopoulos at gmail.com> is an expert in mathematical software, computational geometry, and optimization, and has previous GSoC mentoring experience with Boost C++ libraries (2016-2017) and the R-project (2017).
+Students, please contact the first mentor after completing at least one of the tests below.
 
 ## Tests
 Students, the following test will be helpful.
