@@ -76,9 +76,10 @@ Methods such as `ecmtool` will be investigated to get elementary conversion mode
 Already implemented algorithms, regarding both the creation of the community model and the enumeration of the conversion modes will be considered for that, 
 e.g. (/exchange-enumeration/multicellular_analysis_ove.ipynb)(https://gitlab.com/YlvaKaW/exchange-enumeration/-/blob/main/multicellular_analysis_ove.ipynb)
 
-
-Size: Large (350 hours)  
 Difficulty: Hard
+
+## Size 
+Large (350 hours)  
 
 
 
