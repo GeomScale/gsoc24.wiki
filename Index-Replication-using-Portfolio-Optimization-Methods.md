@@ -25,8 +25,12 @@ The following links provide an overview of some potential approaches:
 [Index Replication using Portfolio Optimization Methods | by Jason Yip | Towards Data Science](https://towardsdatascience.com/index-tracking-portfolio-optimization-8250d27449e6).  
 [Index Replication: Principles And Applications | Lipper Alpha Insight | Refintiv (refinitiv.com)](https://lipperalpha.refinitiv.com/2015/08/index-replication-principles-and-applications/).  
 
-Size: Large (350 hours)  
 Difficulty: Medium
+
+
+## Size 
+Large (350 hours)  
+
 
 ## Mentors
 
