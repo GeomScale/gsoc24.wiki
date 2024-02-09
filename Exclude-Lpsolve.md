@@ -21,6 +21,7 @@ The student will have (i) to make research to find the most CRAN optimization pa
 extended comparison experiments for the software in (i) and (ii), and (iii) implement the computation of the maximum inner ball of a polytope
 in R and C++. Then, the contributor will have to integrate the new function to the python, R and C++ interface of `volesti`.  
 
+**Size**: Medium (150 hours)  
 **Difficulty**: Easy  
 
 ## Skills 
