@@ -46,8 +46,11 @@ A new C++ structure for this walk will have to be implemented. The student will 
 new optimized implementations into existing implementations of volume estimation
 algorithms and (e) perform an extended empirical comparison of all approximation counting methods.
 
-Size: Large (350 hours)  
 Difficulty: Hard
+
+## Size 
+Large (350 hours)  
+
 
 ## Expected impact  
 
