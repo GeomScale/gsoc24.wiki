@@ -14,22 +14,22 @@ Mentors, please edit this wiki page, and add your ideas to the table below.
 
 Contributors, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project **test** and post a link to your solution on the proposal's wiki page.
 
- Proposal                        | Type                  | Languages | Hours |
+ Proposal                        | Type                  | Languages | Size | Hours |
 ---------------------------------|--------------------------|-----------|------|
-[Randomized SDP solver](https://github.com/GeomScale/gsoc24/wiki/Randomized-solver-for-Semidefinite-Programs) | R&D  | C++/R | 350 |  
-[More efficient volume computation](https://github.com/GeomScale/gsoc24/wiki/Volume-computation) | R&D | C++ | 350 |    
-[Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc24/wiki/Exclude-Lpsolve) | Dev |  C++/R | 175 |  
-[Randomized geometric tools for anomaly detection in stock markets](https://github.com/GeomScale/gsoc24/wiki/Randomized-geometric-tools-for-anomaly-detection-in-stock-markets) | Dev | C++/R | 175 | 
-[Leveraging the increased statistical value of flux sampling](https://github.com/GeomScale/gsoc24/wiki/Leveraging-the-increased-statistical-value-of-flux-sampling) | Dev | Python | 350 |
-[Metabolic interactions inference using community flux sampling](https://github.com/GeomScale/gsoc24/wiki/Metabolic-interactions-inference-using-community-flux-sampling) |  R&D | Python | 350 |  
-[Index Replication using Portfolio Optimization Methods](https://github.com/GeomScale/gsoc24/wiki/Index-Replication-using-Portfolio-Optimization-Methods) |  R&D | R/C++ | 350 |  
-[Modernize Linear Program solver interface in dingo](https://github.com/GeomScale/gsoc24/wiki/Modernize-Linear-Program-solver-interface-in-dingo) |  Dev | Python | 175 | 
-[Improve the Cpp implementation of rounding method in volesti library](https://github.com/GeomScale/gsoc24/wiki/Improve-the-Cpp---implementation-of-rounding-method-in-volesti-library) |  Dev | C++ | 175 |  
-[Develop a new rounding method for convex polytopes](https://github.com/GeomScale/gsoc24/wiki/Develop-a-new-rounding-method-for-convex-polytopes) | Dev | C++ | 175 |
-[Partitioning the computational load of Apothesis into threads](https://github.com/GeomScale/gsoc24/wiki/Partitioning-the-computational-load-of-Apothesis-into-threads) | Dev | C++ | 175 |
-[Counting linear extensions with volume computation](https://github.com/GeomScale/gsoc24/wiki/Counting-linear-extensions-with-volume-computation) | R&D | C++ | 350 |
-[Improve sampling routines for Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Improve-sampling-routines-for-Correlation-matrices) | Dev | C++ | 90 |
-[Enhance R interface of volesti with sampling Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Enhance-R-interface-of-volesti-with-sampling-Correlation-matrices) | Dev | R/Rcpp | 90 |
+[Randomized SDP solver](https://github.com/GeomScale/gsoc24/wiki/Randomized-solver-for-Semidefinite-Programs) | R&D  | C++/R | Large | 350 |  
+[More efficient volume computation](https://github.com/GeomScale/gsoc24/wiki/Volume-computation) | R&D | C++ | Large | 350 |    
+[Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc24/wiki/Exclude-Lpsolve) | Dev |  C++/R | Medium | 175 |  
+[Randomized geometric tools for anomaly detection in stock markets](https://github.com/GeomScale/gsoc24/wiki/Randomized-geometric-tools-for-anomaly-detection-in-stock-markets) | Dev | C++/R | Medium | 175 | 
+[Leveraging the increased statistical value of flux sampling](https://github.com/GeomScale/gsoc24/wiki/Leveraging-the-increased-statistical-value-of-flux-sampling) | Dev | Python | Large | 350 |
+[Metabolic interactions inference using community flux sampling](https://github.com/GeomScale/gsoc24/wiki/Metabolic-interactions-inference-using-community-flux-sampling) |  R&D | Python | Large | 350 |  
+[Index Replication using Portfolio Optimization Methods](https://github.com/GeomScale/gsoc24/wiki/Index-Replication-using-Portfolio-Optimization-Methods) |  R&D | R/C++ | Large | 350 |  
+[Modernize Linear Program solver interface in dingo](https://github.com/GeomScale/gsoc24/wiki/Modernize-Linear-Program-solver-interface-in-dingo) |  Dev | Python | Medium | 175 | 
+[Improve the Cpp implementation of rounding method in volesti library](https://github.com/GeomScale/gsoc24/wiki/Improve-the-Cpp---implementation-of-rounding-method-in-volesti-library) |  Dev | C++ | Medium | 175 |  
+[Develop a new rounding method for convex polytopes](https://github.com/GeomScale/gsoc24/wiki/Develop-a-new-rounding-method-for-convex-polytopes) | Dev | C++ | Medium | 175 |
+[Partitioning the computational load of Apothesis into threads](https://github.com/GeomScale/gsoc24/wiki/Partitioning-the-computational-load-of-Apothesis-into-threads) | Dev | C++ | Medium | 175 |
+[Counting linear extensions with volume computation](https://github.com/GeomScale/gsoc24/wiki/Counting-linear-extensions-with-volume-computation) | R&D | C++ | Large | 350 |
+[Improve sampling routines for Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Improve-sampling-routines-for-Correlation-matrices) | Dev | C++ | Small | 90 |
+[Enhance R interface of volesti with sampling Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Enhance-R-interface-of-volesti-with-sampling-Correlation-matrices) | Dev | R/Rcpp | Small | 90 |
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
