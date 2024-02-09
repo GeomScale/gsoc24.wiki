@@ -21,6 +21,7 @@ There should also be a comparison with existing open-source SDP solvers like SDP
 The code will be in C++ with R interfaces using `Rcpp`, following `volesti` structure. 
 Basic documentation for the R version is required.  
 
+**Size**: Large (350 hours)    
 **Difficulty**: Hard  
 
 
