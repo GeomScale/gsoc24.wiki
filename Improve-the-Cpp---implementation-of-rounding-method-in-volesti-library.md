@@ -13,7 +13,7 @@ The contributor will have to discuss with the mentors and find together the part
 
 This project is marked as medium (175 hours). However, the mentors are open to discuss with the contributors how it can be extended to a large project (350 hours). 
 
-Size: Medium (150 hours)  
+Size: Medium (175 hours)  
 Difficulty: Medium
 
 
