@@ -42,10 +42,11 @@ Then, they will extend dingo's [`illustrations.py`](https://github.com/GeomScale
 Both [Plotly](https://plotly.com) and [plotnine](https://plotnine.readthedocs.io/en/v0.12.4/index.html) libraries will be considered. 
 
 Then they will have to run a few experiments on benchmark metabolic networks to assess how their methods scale in real-world metabolic networks and write a brief report with the results.
-
-Size: Large (350 hours)  
+ 
 Difficulty: Medium
 
+## Size
+Large (350 hours)  
 
 ## Expected impact
 
