@@ -15,7 +15,7 @@ Mentors, please edit this wiki page, and add your ideas to the table below.
 Contributors, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project **test** and post a link to your solution on the proposal's wiki page.
 
  Proposal                        | Type                  | Languages | Size | Hours |
----------------------------------|--------------------------|-----------|------|
+---------------------------------|--------------------------|-----------|------|------|
 [Randomized SDP solver](https://github.com/GeomScale/gsoc24/wiki/Randomized-solver-for-Semidefinite-Programs) | R&D  | C++/R | Large | 350 |  
 [More efficient volume computation](https://github.com/GeomScale/gsoc24/wiki/Volume-computation) | R&D | C++ | Large | 350 |    
 [Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc24/wiki/Exclude-Lpsolve) | Dev |  C++/R | Medium | 175 |  
