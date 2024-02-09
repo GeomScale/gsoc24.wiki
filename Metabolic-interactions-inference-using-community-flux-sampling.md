@@ -77,7 +77,7 @@ Already implemented algorithms, regarding both the creation of the community mod
 e.g. (/exchange-enumeration/multicellular_analysis_ove.ipynb)(https://gitlab.com/YlvaKaW/exchange-enumeration/-/blob/main/multicellular_analysis_ove.ipynb)
 
 
-
+Size: Large (350 hours)  
 Difficulty: Hard
 
 
