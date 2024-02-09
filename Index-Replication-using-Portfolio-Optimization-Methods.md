@@ -25,6 +25,9 @@ The following links provide an overview of some potential approaches:
 [Index Replication using Portfolio Optimization Methods | by Jason Yip | Towards Data Science](https://towardsdatascience.com/index-tracking-portfolio-optimization-8250d27449e6).  
 [Index Replication: Principles And Applications | Lipper Alpha Insight | Refintiv (refinitiv.com)](https://lipperalpha.refinitiv.com/2015/08/index-replication-principles-and-applications/).  
 
+Size: Large (350 hours)  
+Difficulty: Medium
+
 ## Mentors
 
 - [Bachelard Cyril](https://www.linkedin.com/in/cyril-bachelard/) <cyril.bachelard at quantarea.ch> He is a Senior Quantitative Research Analyst in OLZ AG since 2011. He is an expert on Quantitative Research, risk forecasting, and optimization models. He is also a Ph.D. student in Algorithmic Sampling and Portfolio Optimization at the University of Lausanne. He holds a master's degree in economics and has further completed studies in mathematics, statistics, and computer science. 
