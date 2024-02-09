@@ -17,8 +17,10 @@ Sampling correlation matrices is a relatively difficult problem due to three con
 
 The student will enhance the R interface of `volesti` with a new R function that will call the C++ samplers of `volesti` through Rcpp.
 
-**Size**: Small (90 hours)  
 **Difficulty**: Easy  
+
+## Size 
+Small (90 hours)  
 
 
 ## Skills 
