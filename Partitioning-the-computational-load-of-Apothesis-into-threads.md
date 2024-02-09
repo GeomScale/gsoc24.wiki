@@ -9,7 +9,7 @@ By default, kMC method is serial. Thus, Apothesis is serial. However, certain pr
 This project is focused on distributing the computational load of Apothesis to threads i.e. a main thread will run Apothesis while other thread will be responsible for running secondary operations such as the output information which in certain cases can be very time consuming. 
 
 ## Size
-Medium
+Medium (175 hours)  
 
 ## Skills
 Required: C++, Threads
