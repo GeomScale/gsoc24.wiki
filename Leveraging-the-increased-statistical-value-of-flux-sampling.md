@@ -43,6 +43,7 @@ Both [Plotly](https://plotly.com) and [plotnine](https://plotnine.readthedocs.io
 
 Then they will have to run a few experiments on benchmark metabolic networks to assess how their methods scale in real-world metabolic networks and write a brief report with the results.
 
+Size: Large (350 hours)  
 Difficulty: Medium
 
 
