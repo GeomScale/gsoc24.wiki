@@ -16,6 +16,7 @@ Sampling correlation matrices is a relatively difficult problem due to three con
 The student will replace Eigen with Spectra routines to solve the Generalized Eigenvalue Problems (GEP) in each step of the random walk. 
 She/he will follow the existing implementations in `volesti` that solve GEPs when sampling from the feasible region of a Semidefinite Program (SDP).
 
+**Size**: Small (90 hours)  
 **Difficulty**: Easy  
 
 
