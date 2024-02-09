@@ -12,6 +12,9 @@ In this project the student has to exploit new non_uniform sampling algorithms t
 
 [3] Ari Pakman, Liam Paninski, [Exact Hamiltonian Monte Carlo for Truncated Multivariate Gaussians](https://arxiv.org/abs/1208.4118).
 
+**Size:** Large (350 hours)  
+**Difficulty:** Hard
+
 ## Mentors
 
 - [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an international expert in mathematical software, computational geometry, and optimization, and has previous GSOC mentoring experience with Boost C++ libraries (2016-2020) and the R-project (2017-2019).
