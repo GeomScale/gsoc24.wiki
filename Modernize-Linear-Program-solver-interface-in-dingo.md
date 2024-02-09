@@ -12,8 +12,11 @@ dingo needs to solve LPs to simplify the convex polytope that corresponds to a m
 
 The contributor will have to replace gurobi with [optlang](https://github.com/opencobra/optlang) Python library to solve the LPs needed. The interface can be more modern and modular as many different solvers can be then used through optlang's interface (such as cplex, gurobipy, scipy). 
 
-Size: Medium (175 hours)  
 Difficulty: Easy  
+
+## Size 
+Medium (175 hours)  
+
 
 ## Skills 
 
