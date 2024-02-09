@@ -14,8 +14,10 @@ There are several software packages that round polytopes by computing the John e
 
 This project will develop a C++ implementation of the transformation, it will use the C++ code in volesti to solve MVEE and apply the inverse transformation to obtain the MVE and finally round the polytope. The contributor will also has to compare the new implementation with PolyRound and write an experimental report based on her/his findings.
 
-**Size**: Medium (175 hours)  
 **Difficulty**: Medium  
+
+## Size 
+Medium (175 hours)  
 
 
 ## Skills 
