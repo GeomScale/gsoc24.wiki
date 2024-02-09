@@ -12,8 +12,10 @@ In this project the student has to exploit new non_uniform sampling algorithms t
 
 [3] Ari Pakman, Liam Paninski, [Exact Hamiltonian Monte Carlo for Truncated Multivariate Gaussians](https://arxiv.org/abs/1208.4118).
 
-**Size:** Large (350 hours)  
 **Difficulty:** Hard
+
+## Size 
+Large (350 hours)  
 
 ## Mentors
 
