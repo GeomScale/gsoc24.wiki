@@ -5,7 +5,7 @@ The code implements the methods in [this paper](https://arxiv.org/abs/2205.03852
 
 For more details contact the mentors.  
 
-Size: Medium (150 hours)  
+Size: Medium (175 hours)  
 Difficulty: Medium
 
 ## Mentors  
