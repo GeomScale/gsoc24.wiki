@@ -28,7 +28,8 @@ Contributors, please look for a project that interests you in the table below. B
 [Develop a new rounding method for convex polytopes](https://github.com/GeomScale/gsoc24/wiki/Develop-a-new-rounding-method-for-convex-polytopes) | Dev | C++ | 175 |
 [Partitioning the computational load of Apothesis into threads](https://github.com/GeomScale/gsoc24/wiki/Partitioning-the-computational-load-of-Apothesis-into-threads) | Dev | C++ | 175 |
 [Counting linear extensions with volume computation](https://github.com/GeomScale/gsoc24/wiki/Counting-linear-extensions-with-volume-computation) | R&D | C++ | 350 |
-[Improve sampling routines for Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Improve-sampling-routines-for-Correlation-matrices) | R&D | C++ | 90 |
+[Improve sampling routines for Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Improve-sampling-routines-for-Correlation-matrices) | Dev | C++ | 90 |
+[Enhance R interface of volesti with sampling Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Enhance-R-interface-of-volesti-with-sampling-Correlation-matrices) | Dev | R/Rcpp | 90 |
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
