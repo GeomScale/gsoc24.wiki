@@ -11,7 +11,11 @@ The aim is to expose in the R interface of `volesti` its C++ routines that one c
 
 Sampling correlation matrices is a relatively difficult problem due to three constraints imposed on a rectangular matrix: positive definiteness, that is, a symmetric matrix with non-negative eigenvalues, fixed unit diagonal elements, and non-diagonal elements bounded in [-1,1]. `volesti relies on the geometric representation of correlation matrices in [1] and the Markov Chain Monte Carlo methods implemented in `volesti` for sampling from a multivariate truncated distribution.
 
-`volesti` includes C++ implementations of MCMC methods to sample Correlation matrices. However, these implementations are not exposed in the R interface of `volesti`
+`volesti` includes C++ implementations of MCMC methods to sample Correlation matrices. However, these implementations are not exposed in the R interface of `volesti`.
+
+### References
+
+[1] Efficient Bayesian inference of systemic risk interlinkages, V Arakelian, A Chalkis (2021).  
 
 ## Details of your coding project
 
@@ -28,8 +32,7 @@ Small (90 hours)
 * Required: C++, R
 * Preferred: Experience with CRAN packages
 
-  
-[1] Efficient Bayesian inference of systemic risk interlinkages, V Arakelian, A Chalkis (2021).  
+ 
 
 
 ## Mentors
