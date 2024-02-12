@@ -8,7 +8,7 @@ These will include at least:
 
 
 Flux sampling will be then conducted using the supported samplers within the `dingo` framework with or without a 
-ginen set of elementary conversion modes.
+given set of elementary conversion modes.
 The latter, would focus on the exchange reactions of the community model.
 
 Cross-feeding interactions will be inferred from the samples based on the 
@@ -24,9 +24,9 @@ Community Genome-Scale models have been used for some time now [1].
 Yet, there are several ways to model a community; each of whom having their own pros and cons [2]. 
 Random flux sampling has become feasible for GEMs in recent years [3], but to scale pathway analysis it is necessary to focus on a subset of pathways or a subnetwork of the full metabolic network.
 
-All features build is going to be in Puthon.
+All features build is going to be in Python.
 Methods such as `ecmtool` will be investigated to get elementary conversion modes.
-All methods and analyses will be performn in Python.
+All methods and analyses will be perform in Python.
 
 
 
@@ -67,7 +67,7 @@ Sampling on EFM: https://gitlab.com/YlvaKaW/exchange-enumeration/-/blob/main/mul
 
 ## Details of your coding project
 
-ecmtool can be used for get the elemntary flux (conversion) modes. 
+ecmtool can be used for get the elementary flux (conversion) modes. 
 the minimal set of conformal generators of a conversion cone (Urbanczik and Wagner, 2005; Clement et al., 2021). Like EFPs, ECMs can be
 
 Methods such as `ecmtool` will be investigated to get elementary conversion modes.
@@ -82,6 +82,10 @@ Difficulty: Hard
 Large (350 hours)  
 
 
+## Skills
+
+* Required: python, basic knowledge in mathematics (especially linear algebra and/or geometry)
+* Preferred: Experience with mathematical software, C++  and/or biology is a plus
 
 ## Expected impact
 
