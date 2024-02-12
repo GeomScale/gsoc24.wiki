@@ -48,6 +48,11 @@ Difficulty: Medium
 ## Size
 Large (350 hours)  
 
+## Skills
+
+* Required: python, basic knowledge in mathematics (especially linear algebra and/or geometry)
+* Preferred: Experience with mathematical software, C++  and/or biology is a plus
+
 ## Expected impact
 
 The project will provide great help in the interpretation of the sampling findings. 
