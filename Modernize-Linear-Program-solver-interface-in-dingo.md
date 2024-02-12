@@ -23,6 +23,10 @@ Medium (175 hours)
 * Required: Python, Linear programming theory
 * Preferred: Experience with mathematical software is a plus 
 
+## Expected impact
+
+This is fundamental for `dingo`, since it will enhance it with several LP solvers and more importantly it will liberate it from the use of proprietary software like gurobi.
+
 ## Mentors
 
 - [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an international expert in mathematical software, computational geometry, and optimization, and has previous GSoC mentoring experience with Boost C++ libraries (2016-2017) and the R-project (2017).
