@@ -17,6 +17,17 @@ In this project the student has to exploit new non_uniform sampling algorithms t
 ## Size 
 Large (350 hours)  
 
+## Skills 
+
+* Required: C++, probability theory, linear algebra
+* Preferred: Experience with mathematical software is a plus 
+
+
+## Expected impact
+
+The projects will provide GeomScale with a even faster volume computation algorithm that can scale to thousands of dimensions in hours. Volume computation is a special case of integration, a fundamental problem in applied mathematics and has numerous applications.
+
+
 ## Mentors
 
 - [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an international expert in mathematical software, computational geometry, and optimization, and has previous GSOC mentoring experience with Boost C++ libraries (2016-2020) and the R-project (2017-2019).
