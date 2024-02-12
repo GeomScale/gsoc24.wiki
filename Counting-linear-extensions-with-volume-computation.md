@@ -51,13 +51,19 @@ Difficulty: Hard
 ## Size 
 Large (350 hours)  
 
+## Skills 
+
+* Required: C++, linear algebra, probability theory
+* Preferred: Experience with mathematical software, combinatorics and convex geometry is a plus
+
+
 
 ## Expected impact  
 
 The impact of this project will be undoubted important in several applications
 in Artificial Intelligence and Machine Learning.
 
-
+## References
 [1] Muise, C. and Beck, J. and McIlraith, S., Optimal Partial-Order Plan Relaxation via MaxSAT, Journal of Artificial Intelligence Research, 2016
 
 [2] T. Niinimaki and P. Parviainen and M. Koivisto, Structure Discovery in Bayesian Networks by Sampling Partial Orders, Journal of Machine Learning Research, 2016
