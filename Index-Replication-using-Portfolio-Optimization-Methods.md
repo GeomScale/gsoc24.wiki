@@ -31,6 +31,17 @@ Difficulty: Medium
 ## Size 
 Large (350 hours)  
 
+## Skills 
+
+* Required: R, C++, linear algebra, optimization
+* Preferred: Experience with mathematical software and/or knowledge in computational finance is a plus 
+
+
+## Expected impact
+
+Index replication is an important tool for portfolio managers seeking returns of indices that are not directly investable for
+most people by mimicking the performance of such indices with investable stocks. That would be a great enhancement for GeomScale packages.
+
 
 ## Mentors
 
