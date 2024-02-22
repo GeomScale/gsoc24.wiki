@@ -99,8 +99,7 @@ This will be the first implementation of this feature in Python and in large sca
 - [Haris Zafeiropoulos](https://hariszaf.github.io) <haris.zafeiropoulos at kuleuven.be> is working on metabolic modeling software development and applications as a post-doc in the [Lab of Systems Biology](http://msysbiology.com) at KU Leuven and has previous GSoC student experience (2021) and mentoring experience with GeomScale (2022) and NRNB (2023).
 
 
-- [Apostolos Chalkis](https://tolischal.github.io) <tolis.chal at gmail.com> is an expert in statistical software, computational geometry, and optimization, and has previous GSoC student experience (2018 & 2019) and mentoring experience with GeomScale (2020 & 2021).
-
+- [Apostolos Chalkis](https://tolischal.github.io) <tolis.chal at gmail.com> is a Research Engineer at Quantagonia GmbH. He is an expert in statistical software, computational geometry, and optimization, and has previous GSoC student experience (2018 & 2019) and mentoring experience with GeomScale (from 2020 to 2023).  
 
 ## Tests
 
