@@ -22,7 +22,7 @@ Contributors, please look for a project that interests you in the table below. B
 [Randomized geometric tools for anomaly detection in stock markets](https://github.com/GeomScale/gsoc24/wiki/Randomized-geometric-tools-for-anomaly-detection-in-stock-markets) | Dev | C++/R | Medium | 175 | 
 [Leveraging the increased statistical value of flux sampling](https://github.com/GeomScale/gsoc24/wiki/Leveraging-the-increased-statistical-value-of-flux-sampling) | Dev | Python | Large | 350 |
 [Metabolic interactions inference using community flux sampling](https://github.com/GeomScale/gsoc24/wiki/Metabolic-interactions-inference-using-community-flux-sampling) |  R&D | Python | Large | 350 |  
-[Index Replication using Portfolio Optimization Methods](https://github.com/GeomScale/gsoc24/wiki/Index-Replication-using-Portfolio-Optimization-Methods) |  R&D | R/C++ | Large | 350 |  
+[Machine Learning and Optimization for Finance: Index Replication](https://github.com/GeomScale/gsoc24/wiki/Machine-Learning-and-Optimization-for-Finance:-Index-Replication) |  R&D | Python/R | Large | 350 |  
 [Modernize Linear Program solver interface in dingo](https://github.com/GeomScale/gsoc24/wiki/Modernize-Linear-Program-solver-interface-in-dingo) |  Dev | Python | Medium | 175 | 
 [Improve the Cpp implementation of rounding method in volesti library](https://github.com/GeomScale/gsoc24/wiki/Improve-the-Cpp---implementation-of-rounding-method-in-volesti-library) |  Dev | C++ | Medium | 175 |  
 [Develop a new rounding method for convex polytopes](https://github.com/GeomScale/gsoc24/wiki/Develop-a-new-rounding-method-for-convex-polytopes) | Dev | C++ | Medium | 175 |
