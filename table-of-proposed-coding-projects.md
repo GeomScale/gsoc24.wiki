@@ -28,6 +28,8 @@ Contributors, please look for a project that interests you in the table below. B
 [Develop a new rounding method for convex polytopes](https://github.com/GeomScale/gsoc24/wiki/Develop-a-new-rounding-method-for-convex-polytopes) | Dev | C++ | Medium | 175 |
 [Partitioning the computational load of Apothesis into threads](https://github.com/GeomScale/gsoc24/wiki/Partitioning-the-computational-load-of-Apothesis-into-threads) | Dev | C++ | Medium | 175 |
 [Counting linear extensions with volume computation](https://github.com/GeomScale/gsoc24/wiki/Counting-linear-extensions-with-volume-computation) | R&D | C++ | Large | 350 |
+[Expose sampling and volume on spectrahedra to R interface of volesti](https://github.com/GeomScale/gsoc24/wiki/Spectrahedra-R-interface) | Dev | R/Rcpp | Medium | 175 |
+[Expose autodiff to R interface of volesti](https://github.com/GeomScale/gsoc24/wiki/Spectrahedra-R-interface) | Dev | R/Rcpp | Medium | 175 |
 [Improve sampling routines for Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Improve-sampling-routines-for-Correlation-matrices) | Dev | C++ | Small | 90 |
 [Enhance R interface of volesti with sampling Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Enhance-R-interface-of-volesti-with-sampling-Correlation-matrices) | Dev | R/Rcpp | Small | 90 |
 
