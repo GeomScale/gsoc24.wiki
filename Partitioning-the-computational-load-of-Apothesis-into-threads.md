@@ -5,7 +5,7 @@ Kinetic Monte Carlo (kMC) method is one of the best methods to study and analyze
 Apothesis is a generalized open-source software for simulating heterogeneous catalysis and deposition processes via kMC. 
 It is based on performing certain processes (adsorption, desorption, diffusion and surface reaction(s)) on lattices. Currently, Apothesis supports simple cubic, FCC, HPC and diamond lattices. It has been used to study both heterogeneous catalysis of CO and related type growth models [2]. 
 
-The sourcecode of Aposthesis hosted on: https://github.com/nixeimar/Apothesis
+The source code of Aposthesis hosted on: https://github.com/nixeimar/Apothesis
 
 ## Details of your coding project
 By default, kMC method is serial. Thus, Apothesis is serial. However, certain processes such us writing the output information or the output lattices can be performed in parallel without interfering with the main process of Apothesis. 
