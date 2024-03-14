@@ -2,7 +2,10 @@
 Kinetic Monte Carlo (kMC) method is one of the best methods to study and analyze surface phenomena such as heterogeneous catalysis and thin film growth. Compared to other methods such as ab initio and Molecular Dynamics (MD), kMC is the only modeling technique able to cope with the large sizes and the long timescales involved while retaining the molecular details [1]. In kMC, a finite set of possible processes or events is assumed a priori which can be performed on or off lattice. kMC allows one to reach practically all timescales and sizes of experimental interest. Especially in film growth, snapshots of the simulation can be directly compared to experimental measurements such as scanning tunneling microscopy images.
 
 ## Related work
-Apothesis is a generalized open-source software for simulating heterogeneous catalysis and deposition processes via kMC. It is based on performing certain processes (adsorption, desorption, diffusion and surface reaction(s)) on lattices. Currently, Apothesis supports simple cubic, FCC, HPC and diamond lattices. It has been used to study both heterogeneous catalysis of CO and related type growth models [2]. 
+Apothesis is a generalized open-source software for simulating heterogeneous catalysis and deposition processes via kMC. 
+It is based on performing certain processes (adsorption, desorption, diffusion and surface reaction(s)) on lattices. Currently, Apothesis supports simple cubic, FCC, HPC and diamond lattices. It has been used to study both heterogeneous catalysis of CO and related type growth models [2]. 
+
+The sourcecode of Aposthesis hosted on: https://github.com/nixeimar/Apothesis
 
 ## Details of your coding project
 By default, kMC method is serial. Thus, Apothesis is serial. However, certain processes such us writing the output information or the output lattices can be performed in parallel without interfering with the main process of Apothesis. 
