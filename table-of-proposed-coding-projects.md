@@ -30,8 +30,7 @@ Contributors, please look for a project that interests you in the table below. B
 [Counting linear extensions with volume computation](https://github.com/GeomScale/gsoc24/wiki/Counting-linear-extensions-with-volume-computation) | R&D | C++ | Large | 350 |
 [Expose sampling and volume on spectrahedra to R interface of volesti](https://github.com/GeomScale/gsoc24/wiki/Spectrahedra-R-interface) | Dev | R/Rcpp | Medium | 175 |
 [Expose autodiff to R interface of volesti](https://github.com/GeomScale/gsoc24/wiki/Autodiff-R-interface) | Dev | R/Rcpp | Medium | 175 |
-[Improve sampling routines for Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Improve-sampling-routines-for-Correlation-matrices) | Dev | C++ | Small | 90 |
-[Enhance R interface of volesti with sampling Correlation matrices](https://github.com/GeomScale/gsoc24/wiki/Enhance-R-interface-of-volesti-with-sampling-Correlation-matrices) | Dev | R/Rcpp | Small | 90 |
+[Improve sampling routines for Correlation matrices and R interface](https://github.com/GeomScale/gsoc24/wiki/Improve-sampling-routines-for-Correlation-matrices-and-R-interface) | Dev | C++ | Small | 90 |  
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
