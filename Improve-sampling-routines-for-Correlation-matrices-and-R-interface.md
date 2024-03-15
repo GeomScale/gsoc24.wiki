@@ -3,7 +3,9 @@
 Sampling from correlation matrices is useful for numerous applications in statistics and bioinformatics. 
 It is a fundamental problem in numerous Bayesian models.
 This coding project considers the case of sampling uniformly from the set of correlation matrices.
-The aim is to improve the relative computational subroutines in `volesti` that will allows faster sampling of correlation matrices. 
+The aim is to improve the relative computational subroutines in `volesti` that will allows faster sampling of correlation matrices.
+The contributor will also has to expose in the R interface of `volesti` its C++ routines that one could use to sample Correlation matrices
+through Rvolesti.
 
 
 
@@ -14,7 +16,7 @@ Sampling correlation matrices is a relatively difficult problem due to three con
 ## Details of your coding project
 
 The student will replace Eigen with Spectra routines to solve the Generalized Eigenvalue Problems (GEP) in each step of the random walk. 
-She/he will follow the existing implementations in `volesti` that solve GEPs when sampling from the feasible region of a Semidefinite Program (SDP).
+She/he will follow the existing implementations in `volesti` that solve GEPs when sampling from the feasible region of a Semidefinite Program (SDP). She/he will also expose the C++ functions to the Rvolesti by implementing new R and Rcpp functions.
 
   
 **Difficulty**: Easy  
