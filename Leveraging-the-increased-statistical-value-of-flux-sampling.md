@@ -39,7 +39,7 @@ For more information contact the mentors.
 
 The contributor will have to initiate the a post-process statistical analysis of the returned samples.
 Then, they will extend dingo's [`illustrations.py`](https://github.com/GeomScale/dingo/blob/develop/dingo/illustrations.py) to visualize reaction pairs found correlated.
-Both [Plotly](https://plotly.com) and [plotnine](https://plotnine.readthedocs.io/en/v0.12.4/index.html) libraries will be considered. 
+Both [Plotly](https://plotly.com) and [plotnine](https://plotnine.org/) libraries will be considered. 
 
 Then they will have to run a few experiments on benchmark metabolic networks to assess how their methods scale in real-world metabolic networks and write a brief report with the results.
  
