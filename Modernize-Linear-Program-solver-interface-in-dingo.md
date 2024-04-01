@@ -40,7 +40,7 @@ Contributors, please contact the first and the third mentor after completing at 
 
 Contributors, please do one or more of the following tests before contacting the mentors.
 
-- Easy: compile and run `dingo`. Use the documentation to sample from the flux space of e_coli.
+- Easy: compile and run `dingo`. Sample from the flux space of e_coli.
 - Medium: Compare the run-times of optlang with gurobi (or other open-source libraries like scipy if you d not have a gurobi license)
 - Hard: Write Python code to compute the largest ball of a polytope using any open source library of choice.
 
