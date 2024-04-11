@@ -25,6 +25,15 @@ To sample uniformly from a convex polytope, `dingo` uses Multiphase Monte Carlo 
 
 Metabolic models are usually in SBML format and can be visualized through [Cytoscape](https://cytoscape.org).
 
+<!-- 
+Cytoscape app to load SBML models:
+https://apps.cytoscape.org/apps/cy3sbml 
+
+Cytoscape app to deal with community models:
+https://github.com/univieCUBE/ScyNet
+https://apps.cytoscape.org/apps/scynet
+-->
+
 For more information contact the mentors.
 
 
